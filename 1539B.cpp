@@ -1,5 +1,5 @@
 // problem 1539B - codeforces
-#include <bits/stdc++.h>
+#include <bits/stdc++d>
 using namespace std;
 int main() {
   int n, q;
